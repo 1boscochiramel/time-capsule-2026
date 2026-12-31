@@ -6,31 +6,14 @@ ol{list-style:none;margin:32px auto;padding:0 20px;max-width:620px}
 li{border-left:3px solid #a6803a;padding:0 0 48px 20px;text-align:left}
 .when{margin:0;color:#a6803a;letter-spacing:.1em}h2{margin:4px 0 12px}
 .play{position:relative;display:block;width:100%;padding:0;border:3px solid #a6803a;background:none;cursor:pointer;font:inherit;color:inherit}
-.play img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
-.play::after{content:"\25B6";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;line-height:46px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:18px;text-align:center}
+.play img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.thumb::after{content:"\25B6";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;line-height:46px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:18px;text-align:center}
 .play span{display:block;padding:6px 2px}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:900px;margin:32px auto;padding:0 16px}@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #box{position:fixed;inset:0;background:#000;display:none;z-index:9}#box video{width:100%;height:100%}
 #x{position:absolute;top:12px;right:14px;z-index:10;font-size:28px;background:rgba(0,0,0,.6);color:#fff;border:0;border-radius:50%;width:44px;height:44px}
 .qr{display:flex;align-items:center;gap:16px;margin-top:12px;color:inherit}.qr img{width:130px}
-</style></head><body><h1>TIME CAPSULE<b>2026</b></h1><div class="grid"><button class="play" data-v="videos/amsterdam.mp4"><img src="img/amsterdam.jpg" alt=""><span>Amsterdam</span></button><button class="play" data-v="videos/singapore.mp4"><img src="img/singapore.jpg" alt=""><span>Singapore</span></button><button class="play" data-v="videos/world-cup.mp4"><img src="img/world-cup.jpg" alt=""><span>World Cup screening</span></button><button class="play" data-v="videos/malhars-farewell.mp4"><img src="img/malhars-farewell.jpg" alt=""><span>Malhar&#x27;s Farewell</span></button><button class="play" data-v="videos/potluck.mp4"><img src="img/potluck.jpg" alt=""><span>Potluck</span></button><button class="play" data-v="videos/dubai.mp4"><img src="img/dubai.jpg" alt=""><span>Dubai</span></button><button class="play" data-v="videos/carol-night.mp4"><img src="img/carol-night.jpg" alt=""><span>Carol Night</span></button><button class="play" data-v="videos/mumbai.mp4"><img src="img/mumbai.jpg" alt=""><span>Mumbai</span></button></div><h2>The year in order</h2><ol>
-<li><p class="when">May</p><h2>Amsterdam</h2>
-<button class="play" data-v="videos/amsterdam.mp4" aria-label="Play Amsterdam"><img src="img/amsterdam.jpg" alt=""></button></li>
-<li><p class="when">June</p><h2>Singapore</h2>
-<button class="play" data-v="videos/singapore.mp4" aria-label="Play Singapore"><img src="img/singapore.jpg" alt=""></button></li>
-<li><p class="when">July</p><h2>World Cup screening</h2>
-<button class="play" data-v="videos/world-cup.mp4" aria-label="Play World Cup screening"><img src="img/world-cup.jpg" alt=""></button></li>
-<li><p class="when">7 September</p><h2>Malhar&#x27;s Farewell</h2>
-<button class="play" data-v="videos/malhars-farewell.mp4" aria-label="Play Malhar&#x27;s Farewell"><img src="img/malhars-farewell.jpg" alt=""></button></li>
-<li><p class="when">12 September</p><h2>Potluck</h2>
-<button class="play" data-v="videos/potluck.mp4" aria-label="Play Potluck"><img src="img/potluck.jpg" alt=""></button></li>
-<li><p class="when">November</p><h2>Dubai</h2>
-<button class="play" data-v="videos/dubai.mp4" aria-label="Play Dubai"><img src="img/dubai.jpg" alt=""></button></li>
-<li><p class="when">14 December</p><h2>Carol Night</h2>
-<button class="play" data-v="videos/carol-night.mp4" aria-label="Play Carol Night"><img src="img/carol-night.jpg" alt=""></button></li>
-<li><p class="when">26–27 December</p><h2>Mumbai</h2>
-<button class="play" data-v="videos/mumbai.mp4" aria-label="Play Mumbai"><img src="img/mumbai.jpg" alt=""></button></li>
-</ol><div id="box"><button id="x" aria-label="Close">&times;</button><video controls playsinline></video></div>
+.grid .play{display:flex;flex-direction:column}.thumb{position:relative;display:block}.play span small{display:block;color:#a6803a;letter-spacing:.08em}.play span b{display:block;font-size:1.1em}.play span em{display:block;font-size:.9em;line-height:1.25;margin-top:3px}</style></head><body><h1>TIME CAPSULE<b>2026</b></h1><div class="grid"><button class="play" data-v="videos/amsterdam.mp4"><i class="thumb"><img src="img/amsterdam.jpg" alt=""></i><span><small>May</small><b>Amsterdam</b><em>Canals, swans and meals with new friends</em></span></button><button class="play" data-v="videos/singapore.mp4"><i class="thumb"><img src="img/singapore.jpg" alt=""></i><span><small>June</small><b>Singapore</b><em>Night lights, city walks and new faces</em></span></button><button class="play" data-v="videos/world-cup.mp4"><i class="thumb"><img src="img/world-cup.jpg" alt=""></i><span><small>July</small><b>World Cup screening</b><em>Late nights round the projector</em></span></button><button class="play" data-v="videos/malhars-farewell.mp4"><i class="thumb"><img src="img/malhars-farewell.jpg" alt=""></i><span><small>7 September</small><b>Malhar&#x27;s Farewell</b><em>An evening game to send Malhar off</em></span></button><button class="play" data-v="videos/potluck.mp4"><i class="thumb"><img src="img/potluck.jpg" alt=""></i><span><small>12 September</small><b>Potluck</b><em>Candlelight, food and a full room</em></span></button><button class="play" data-v="videos/dubai.mp4"><i class="thumb"><img src="img/dubai.jpg" alt=""></i><span><small>November</small><b>Dubai</b><em>Souks, the skyline and the conference</em></span></button><button class="play" data-v="videos/carol-night.mp4"><i class="thumb"><img src="img/carol-night.jpg" alt=""></i><span><small>14 December</small><b>Carol Night</b><em>Carols and music under the lights</em></span></button><button class="play" data-v="videos/mumbai.mp4"><i class="thumb"><img src="img/mumbai.jpg" alt=""></i><span><small>26–27 December</small><b>Mumbai</b><em>Two days showing friends around</em></span></button></div><div id="box"><button id="x" aria-label="Close">&times;</button><video controls playsinline></video></div>
 <script>const box=document.getElementById("box"),v=box.querySelector("video");
 function shut(){v.pause();box.style.display="none"}
 document.querySelectorAll(".play").forEach(b=>b.onclick=()=>{box.style.display="block";v.src=b.dataset.v;v.play()});
